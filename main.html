@@ -1,16 +1,35 @@
 <!DOCTYPE html>
-
-<html>
-
+<html lang="en">
 <head>
-	<link rel="stylesheet" href="styles.css">
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Accessible Web Page Example</title>
+  <link rel="stylesheet" href="styles.css">
 </head>
-
 <body>
-	<!-- the entire body must be written by student -->
-    <script type="text/javascript" src="./script.js">
-</script>
+
+  <header>
+    <h1 role="heading">Web Accessibility Basics</h1>
+    <nav role="navigation">
+      <a href="#overview">Overview</a> |
+      <a href="#features">Features</a> |
+      <a href="#contact">Contact</a>
+    </nav>
+  </header>
+
+  <main>
+    <img role="img" src="accessibility-diagram.png" alt="Diagram showing a screen reader interacting with semantic HTML elements">
+
+    <p>
+      Web accessibility ensures that websites and applications are usable by everyone, including people who rely on assistive technologies like screen readers.
+    </p>
+
+    <ul role="list">
+      <li role="listitem">Use clear headings to organize page content.</li>
+      <li role="listitem">Provide descriptive alt text for all meaningful images.</li>
+      <li role="listitem">Ensure keyboard navigation works across all interactive elements.</li>
+    </ul>
+  </main>
 
 </body>
-
 </html>
